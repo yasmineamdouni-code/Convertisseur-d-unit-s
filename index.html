@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convertisseur d'unités de longueur, masse et température.">
+  <title>Convert | Convertisseur d'unités</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <a class="brand" href="#">convert<span>+</span></a>
+      <span class="status">OUTIL DE CONVERSION</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">SIMPLE · RAPIDE · PRÉCIS</p>
+      <h1>Les unités,<br><span>en toute simplicité.</span></h1>
+      <p>Choisissez une catégorie, saisissez une valeur et obtenez votre résultat instantanément.</p>
+    </section>
+
+    <section class="converter">
+      <div class="categories" role="group" aria-label="Catégorie de conversion">
+        <button class="category active" data-category="length">↔ Longueur</button>
+        <button class="category" data-category="mass">◉ Masse</button>
+        <button class="category" data-category="temperature">℃ Température</button>
+      </div>
+
+      <div class="conversion-grid">
+        <div class="unit-panel">
+          <label for="amount">Valeur à convertir</label>
+          <input id="amount" type="number" step="any" value="1" placeholder="Ex. 12.5">
+          <label for="from-unit">De</label>
+          <select id="from-unit"></select>
+        </div>
+
+        <button id="swap" class="swap" aria-label="Inverser les unités">⇄</button>
+
+        <div class="unit-panel">
+          <label for="to-unit">Convertir en</label>
+          <div class="result" id="result" aria-live="polite">100</div>
+          <label for="to-unit">Vers</label>
+          <select id="to-unit"></select>
+        </div>
+      </div>
+
+      <div class="result-line">
+        <span>RÉSULTAT</span>
+        <strong id="result-label">1 m = 100 cm</strong>
+      </div>
+
+      <p id="error" role="alert"></p>
+      <button id="reset" class="reset">Réinitialiser</button>
+    </section>
+
+    <footer>
+      Les conversions sont calculées localement dans votre navigateur.<br>
+      © 2026 · Mini-projet Programmation Web
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
